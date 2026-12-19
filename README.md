@@ -1,4 +1,4 @@
-# Library Management System
+# Inventory and Order Processing System
 
 A command-line Inventory and Order Processing System written in Go using only the standard library. It supports reading products and orders from JSON files, processing orders concurrently and writing a daily report and error handling without crashing.
 
