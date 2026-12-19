@@ -1,0 +1,86 @@
+[
+    {
+      "id": "P001",
+      "name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 89.99,
+      "stock": 14
+    },
+    {
+      "id": "P002",
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 39.50,
+      "stock": 4
+    },
+    {
+      "id": "P003",
+      "name": "USB-C Hub",
+      "category": "Electronics",
+      "price": 29.00,
+      "stock": 20
+    },
+    {
+      "id": "P004",
+      "name": "Desk Lamp",
+      "category": "Home",
+      "price": 45.00,
+      "stock": 3
+    },
+    {
+      "id": "P005",
+      "name": "Ceramic Mug",
+      "category": "Home",
+      "price": 12.50,
+      "stock": 25
+    },
+    {
+      "id": "P006",
+      "name": "Ergonomic Chair Cushion",
+      "category": "Home",
+      "price": 34.00,
+      "stock": 8
+    },
+    {
+      "id": "P007",
+      "name": "Go Programming Handbook",
+      "category": "Books",
+      "price": 49.99,
+      "stock": 10
+    },
+    {
+      "id": "P008",
+      "name": "Distributed Systems Notes",
+      "category": "Books",
+      "price": 55.00,
+      "stock": 2
+    },
+    {
+      "id": "P009",
+      "name": "Notebook A5",
+      "category": "Stationery",
+      "price": 8.00,
+      "stock": 30
+    },
+    {
+      "id": "P010",
+      "name": "Gel Pen Set",
+      "category": "Stationery",
+      "price": 6.50,
+      "stock": 5
+    },
+    {
+      "id": "P011",
+      "name": "Insulated Bottle",
+      "category": "Outdoors",
+      "price": 24.00,
+      "stock": 12
+    },
+    {
+      "id": "P012",
+      "name": "Daypack 20L",
+      "category": "Outdoors",
+      "price": 64.00,
+      "stock": 1
+    }
+  ]
